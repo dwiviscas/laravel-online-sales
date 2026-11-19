@@ -5,10 +5,11 @@ use App\Http\Controllers\Admin\ProductController as AdminProductController;
 use App\Http\Controllers\Admin\ShippingServiceController;
 use App\Http\Controllers\Admin\StockController;
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\ProductCatalogController;
 use Illuminate\Support\Facades\Route;
 
-// Dummy route
-Route::get('/', fn () => view('layouts.app'))->name('shop.index');
+Route::get('/', [ProductCatalogController::class, 'index'])->name('shop.index');
+Route::get('/produk/{product:slug}', [ProductCatalogController::class, 'show'])->name('shop.show');
 Route::get('/admin', fn () => 'Dashboard admin')
     ->middleware(['auth', 'role:admin'])->name('admin.dashboard');
 

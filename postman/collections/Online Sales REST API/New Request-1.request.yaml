@@ -1,0 +1,31 @@
+$kind: http-request
+name: New Request
+url: "{{base_url}}/auth/login"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "recipient_name": "Budi Customer",
+      "phone": "081234567890",
+      "address": "Jl. Praktikum No. 10, Purwokerto",
+      "shipping_service_id": 1,
+      "items": [
+        {"product_id": 1, "quantity": 2},
+        {"product_id": 2, "quantity": 1}
+      ]
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{customer_token}}"
+scripts:
+  - type: afterResponse
+    code: |-
+      const json = pm.response.json();
+      pm.collectionVariables.set('customer_token', json.access_token);
+    language: text/javascript
+order: 2000

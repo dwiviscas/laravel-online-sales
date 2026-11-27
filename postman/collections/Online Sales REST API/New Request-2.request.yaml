@@ -1,0 +1,14 @@
+$kind: http-request
+name: New Request
+url: "?"
+method: POST
+headers:
+  Accept: application/json
+  Content-Type: application/json
+queryParams:
+  "": null
+auth:
+  type: bearer
+  credentials:
+    token: "{{customer_token}}"
+order: 5000

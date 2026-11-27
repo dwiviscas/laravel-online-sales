@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{base_url}}/auth/me"
+method: GET
+headers:
+  Accept: application/json
+  "": ""
+auth:
+  type: inherit
+  credentials:
+    id: e393ba66-57fe-49fe-a71d-a9580ecf4747
+order: 4000

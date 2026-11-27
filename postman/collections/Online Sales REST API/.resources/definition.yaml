@@ -20,5 +20,5 @@ variables:
     disabled: false
 auth:
   - id: e393ba66-57fe-49fe-a71d-a9580ecf4747
-    type: noauth
-    name: No Auth
+    type: bearer
+    name: Bearer Token

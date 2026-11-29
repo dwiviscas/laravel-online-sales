@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{base_url}}/auth/login"
+url: https://laravel-online-sales-brown.vercel.app/api/v1/checkout
 method: POST
 headers:
   Content-Type: application/json
@@ -8,20 +8,17 @@ body:
   type: json
   content: |-
     {
-    "email": "admin@example.com",
-    "password": "Admin12345!",
-    "device_name": "Postman Admin"
+    "recipient_name": "Budi Customer",
+    "phone": "081234567890",
+    "address": "Jl. Praktikum No. 10, Purwokerto",
+    "shipping_service_id": 1,
+    "items": [
+    {"product_id": 4, "quantity": 1},
+    {"product_id": 2, "quantity": 1}
+    ]
     }
 auth:
   type: bearer
   credentials:
-    token: 8|9rLfKdXSpMdA4juw5RXW9eRhOb5xW9dzgkZnoUTz98965a41
-scripts:
-  - type: afterResponse
-    code: |+
-      const json = pm.response.json();
-      pm.collectionVariables.set('customer_token', json.access_token);
-
-
-    language: text/javascript
+    token: 2|HNKf5pc1ME60kIslWYfIXcVX8tVuCKHS700DbY1Kfe2a4861
 order: 1000

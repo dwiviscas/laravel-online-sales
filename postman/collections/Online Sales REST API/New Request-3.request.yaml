@@ -1,0 +1,5 @@
+$kind: http-request
+name: New Request
+url: " https://laravel-online-sales-brown.vercel.app/api/v1/products"
+method: GET
+order: 6000

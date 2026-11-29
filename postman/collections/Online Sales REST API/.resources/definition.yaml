@@ -9,16 +9,15 @@ variables:
   - key: order_id
     value: ""
     disabled: false
-  - key: ""
-    value: ""
+  - key: bearer_token_01jl
+    secret: true
     disabled: false
   - key: base_url
     value: ""
-    disabled: false
-  - key: bearer_token_01jl
-    secret: true
     disabled: false
 auth:
   - id: e393ba66-57fe-49fe-a71d-a9580ecf4747
     type: bearer
     name: Bearer Token
+    credentials:
+      token: 3|e10vpnyrxLNwC2yRANV4SGXPl2Cd4kbshW2tGvIy530fff75

@@ -1,0 +1,15 @@
+$kind: http-request
+name: New Request
+url: https://laravel-online-sales-brown.vercel.app/api/v1/products
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Keyboard Mechanical RGB V3",
+      "price": 350000,
+      "stock": 10
+    }
+order: 7000

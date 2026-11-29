@@ -1,6 +1,6 @@
 $kind: http-request
-url: "{{base_url}}/auth/me"
-method: GET
+url: https://laravel-online-sales-brown.vercel.app/api/v1
+method: POST
 headers:
   Accept: application/json
   "": ""
